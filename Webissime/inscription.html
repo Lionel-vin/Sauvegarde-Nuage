@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="inscription.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="tout">
+        <h1>INSCRIPTION AU FORUM INFORMATIQUE</h1>
+
+        <div class="formulaire">
+            
+            <form action="validation.php" name="inscription" method="post" >
+                <fieldset>
+                    <table>
+                        <td><legend><strong>Vos renseignements:</strong></legend></td>
+
+                    <tr>
+
+                    <td>    <label for="nom">Nom:</label></td>
+                     <td>   <input type="text" name="nom" placeholder="Votre nom" required> <br></td>
+                        
+                    </tr>
+
+                   <tr>
+                       <td> <label for="prenom">Prénom:</label></td>
+                       <td><input type="text" name="prenom" placeholder="Votre prenom" required><br></td>
+                    </tr>
+                    <tr>
+                    
+                        <td><label for="date">Date de naissance:</label></td>
+                        <td><input type="date" name="date" placeholder="Votre date de naissance" required><br></td>
+                    </tr>                    
+                    
+                    <tr>
+                        <td><label for="telephone">N°Telephone (portable):</label></td>
+                        <td><input type="tel" name="telephone" placeholder="06 ou 07--" required><br></td>
+                    </tr>
+                    
+                    <tr>
+                        <td><label for="mel">Mel:</label></td>
+                        <td><input type="email" name="mel" placeholder="adresse valide" required><br></td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="mdp">Mot de passe:</label></td>
+                        <td><input type="password" name="mdp" placeholder="Votre mots de passe" pattern=".{12,}" required><br></td>
+                    </tr>
+                        
+                    <fieldset>
+                            <td><legend><strong> Adresse:</strong></legend>
+
+                            <tr>
+                                <td><label for="rue">N° Rue:</label></td>
+                                <td><input type="number" min="1" max="200000" name="rue" placeholder="Votre numero de rue" required><br></td>
+                            </tr> 
+
+                            <tr>
+                                <td><label for="ru">Rue:</label></td>
+                                <td><input type="text" name="ru" placeholder="Rue/Boulevard/.." required><br></td>
+                            </tr>            
+                            
+                            <tr>
+                                <td><label for="cp">Le CP:</label></td>
+                                <td><input type="number" name="cp" placeholder="le CP 5 chiffres" required><br></td>
+                            </tr>                        
+
+                            <tr>
+                                <td><label for="ville">Ville:</label></td>
+                                <td><input type="text" name="ville" placeholder="la Ville" required></td>
+                            </tr>    
+                    </fieldset><br>
+        <tr>
+
+            <td><label><strong>Sexe:</strong></td>
+                <td><input type="radio" name="sexe" value="homme" class="sexe" required>
+                <label for="masculin">Masculin</label>
+                <input type="radio" name="sexe" value="femme" class="sexe" required>
+                <label for="feminin">Féminin</label></td>
+            </label> <br>
+        </tr>
+        <tr>
+
+        <td>    <label for="pref">Préférence informatique:</label></td>
+         <td>   <select name="pref" required >
+                <optgroup label="Domaine générale">
+                    <option value="commercial">Commercial</option>
+                    <option value="multimedia">Multimédia</option>
+                </optgroup>
+                <optgroup label="Plus précisemment">
+                    <option value="dev">Developpeur(se)</option>
+                    <option value="formateur">Formateur(trice)</option>
+                </optgroup>
+            </select></td> <br> <br>
+        </tr>
+        <tr>
+
+            <td><label ><strong>Système d'exploitation: </strong></td>
+               <td> <input type="checkbox" name="os" value="linux" > Linux 
+                <input type="checkbox" name="os" value="mac" > Mac 
+                <input type="checkbox" name="os" value="windows" > Windows 
+            </label></td> <br> <br>
+        </tr>
+        <tr>
+
+        <td> <label for="forum">Nombre de forum informatique:</label></td>
+        <td><input type="number" min="0" max="3" name="forum" placeholder="3 maxis!" required><br></td>
+        </tr>    
+        <tr>
+
+           <td> <label for="">
+                Nombre d'heure de travail/jour: </td> 
+                <td><input type="range" min="0" max="10" value="0" step="1" required> 
+            </label> </td><br> <br>
+        </tr>    
+        <tr>
+
+            <td><label>Sélectionner les fichiers (images) à télécharger</td><td> <input type="file" name="image" accept="images/*" multiple  class="file"></label> </td> <br> <br>
+        </tr>
+        <tr>
+
+            <td><button type="reset">Effacer</button></td>
+            <td><button type="submit">Envoyer</button></td>
+        </tr>
+    </table>
+    </fieldset>
+</form>
+</div>
+
+</div>
+
+</body>
+</html>

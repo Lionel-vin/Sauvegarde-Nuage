@@ -1,0 +1,57 @@
+.cv{
+    
+
+    position: relative;
+     background-color: rgb(147, 160, 244); 
+    margin-left: 15%;
+    margin-right: 15%;
+    margin-top: 5%;
+    padding: 2%;
+    border-radius: 34px;
+}
+.info{
+    text-align: center;
+        align-items: center;
+    
+
+}
+.adresse{
+    position: absolute;
+    right: 50;
+    text-align: right;
+    width: 100%;
+    
+}
+.corps{
+    margin-top: 12%;
+
+}
+.nom{
+    padding: 2%;
+    padding-bottom: 14%;
+    background-color: rgb(182, 233, 241);
+    border-radius: 34px;
+    display: block;
+   
+}
+h2{
+    background-color: rgb(182, 233, 241);
+    border-radius: 4px;
+    padding: 2px;
+}
+.photo{
+    width: 15%;
+    
+    height: 20%;
+    border-radius: 4px;
+    background-image: url("../images/7f342260d89146bb6fc8c4f5b6e03e76.jpg");
+    background-size: cover;
+    border-radius: 90px;
+ 
+}
+img{
+    width: 15%;
+    height: 20%;
+    background-color: aliceblue;
+   
+}

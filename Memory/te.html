@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="brouillon.js"></script>
+    <title>Document</title>
+</head>
+<body onload="test()" style="background-image: url('imageMemory/fondec.jpg'); background-size: cover;">
+   <h1><strong>ELDEN RING MEMORY</strong></h1>
+<div style="display: flex;"></div>
+        <p style="margin-left: 230px; font-size: small;">Nombre de Paires trouvés:</p><p class="paireFinded" style="font-size: small;"></p> 
+        <div style="display: flex; ">
+            <p style="margin-left: 230px; font-size: small;">Nombre de coup joués:</p><p class="coupJoué"></p><p style="margin-left: 350px;font-size: small;">Nombre de points gagnés:</p>
+
+        </div>
+        <div style="display: flex;" class="tsentsy">
+            <label style="font-size: small;" >Niveau de difficulté
+                <select name="" id="" class="niveau" style="font-size: small;">
+                    <option style="font-size: small;" value="2000" >Facile</option>
+                    <option style="font-size: small;" value="900" selected>Moyen</option>
+                    <option style="font-size: small;" value="600">Difficile</option>
+                </select>
+            </label>
+            <label style="margin-left: 250px;" >Nombre de case
+                <select name="" class="nombreCase" id="">
+                    <option value="8" selected>8</option>
+                    <option value="16">16</option>
+                    <option value="32">32</option>
+                </select>
+            </label>
+            <img src="" alt="" >
+
+            <button style="margin-left: 350px;" onclick="window.location.replace('memory.html');">Rejouer</button>
+        </div>
+       <style>
+        p{color: rgb(209, 235, 235);}
+        label{color: rgb(209, 235, 235);}
+        h1{
+            text-shadow: 12px 12px 12px black;
+            text-align: center;
+            color: rgb(251, 231, 15);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-style: italic;
+        }
+        button{background-color: rgb(244, 255, 86);transition: 0.7s;}
+        select{background-color: rgb(244, 255, 86);transition: 0.7s;}
+        button:hover{transition: 0.7s;padding-left:3px;padding-top:3px;padding-bottom:3px;padding-right:3px;background-color:(252, 252, 187);}
+        
+        select:hover{transition: 0.7s;padding-left:3px;padding-top:3px;padding-bottom:3px;padding-right:3px;background-color:(252, 252, 187);}
+       </style>
+</body>
+</html>

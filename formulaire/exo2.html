@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
+
+<form action="page3.php" method="post">
+    <fieldset>
+        <legend>Civilité</legend>
+        <label >Madame  <input type="radio" id="sex1" name="civilite" value="Madame" /> <br> 
+        <label >Monsieur  <input type="radio" id="sex2" name="civilite" value="Monsieur" /> <br>
+        <label >Mademoiselle  <input type="radio" id="sex2" name="civilite" value="Mademoiselle" />
+
+    </fieldset>
+    Nom:     <input type="text" name="nom" required> <br> <br>
+    Prenom:  <input type="text" name="prenom" required> <br> <br>
+    Disponibilité hebdomadaire: <br> 
+    <label >La semaine</label > 
+    <input type="checkbox"  name="interets[]"   value="La semaine"/>
+    <label >Le week-end</label> 
+    <input type="checkbox" name="interets[]"   value="Le week end"/>
+    <label >La journée</label> 
+    <input type="checkbox" name="interets[]"   value="La journée" />
+    <label >Le soir</label>
+    <input type="checkbox" name="interets[]"   value="Le soir" />
+
+
+    <br>Situation actuelle: 
+    <select name="situation" >
+        <option  >en activité</option>
+        <option >à la recherche d'emploi</option>
+        
+        </select><br>
+    <br>
+   <br>
+    <input type="submit" name="envoyer" value="Envoyer"> <br>
+    <input type="reset" name="annuler" value="Rétablir">
+</form>
+

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="page2.css">
+    <title>BTS SIO</title>
+</head>
+<body>
+    <h2>Présentation génerale d'Internet</h2>
+    <ol>
+        <li><a  href="#nun">L'origine d'internet</a></li>
+        <li><a  href="#ko">La circulation des données</a></li>
+        <li><a href="#ju">Pourquoi le mot «internet» ?</a></li>
+        <li><a href="#mo">Un réseau informatique mondial</a></li>
+        <li><a href="#lo">Tout le monde à égalité</a></li>
+    </ol>
+    <ol>
+        <h1 >
+            <li id="nun">
+                L'origine d'internet est américaine 
+            </li>
+        </h1>
+        <p>Pendant la guerre froide affrontant les états-unis et l'ex union soviétique, les américains décident de mettre en place un réseau global de communications qui soit « indéstructible dans sa totalité ». C'est alors que le département de la défense Américaine mandate l'agence ARPA (Advanced Research Projects Agency) pour effectuer des recherches technologiques , afin de mener à bien ce projet de réseau de communication. C'est après une dizaine d'années de recherche (et des moyens financiers à la hauteur du projet) ,que l'agence monte en 1970, le premier réseau de communication qui sera nommé ARPANET (a l'effigie de l'agence)</p>
+        <p>La structure du réseau est faite à la manière d'une toile d'araignée (web), c'est à dire que si un des éléments placé à l'intersection de deux fils de la toile est défectueux, il est toujours possible d'emprunter un autre chemin.</p>
+        <img src="../images/Internet1.JPG" alt="">
+        <h5><i>figure 1</i></h5>
+        <img src="../images/Internet2.JPG" alt="">
+        <h5><i>figure 2</i></h5>
+        <h1 id="ko">
+            <li >
+                La circulation des données
+            </li>
+        </h1>
+        <p>A l'origine, à la fin des années 60, l'armée américaine désirait bénéficier d'un système permettant d'envoyer d'un bout du 
+            territoire à l'autre des documents en toute sécurité. Des scientifiques ont donc mis au point des règles de circulation des 
+            données (protocoles) connues sous le nom de <a href="sceance3page3.html">TCP/IP</a></p>
+        <p>-Le premier principe est que le document est divisé en nombreux petits paquets comme les pièces d'un puzzle. Chaque paquet est
+             numéroté et contient entre autres les adresses des machines de départ et d'arrivée. Ainsi, si un paquet est intercepté, il ne
+              suffit pas à connaître l'ensemble du message.</p>
+        <p>-Le second principe est que ces paquets ne doivent pas suivre le même chemin pour arriver à destination. Ils sont donc envoyés
+             via des circuits différents, passent par des ordinateurs (routeurs) dont le rôle est comparable à celui des échangeurs 
+             autoroutiers. Ainsi, il n'est pas possible d'intercepter la totalité des paquets pour reconstituer le message.</p>
+        
+        <p>Pour terminer, ces paquets se rassemblent sur la machine de destination. Ceci explique qu'un fichier très volumineux 
+            (comme une image par exemple) donc générateur de nombreux paquets arrive progressivement sur nos écrans lorsque l'on charge 
+            une page Web.</p>
+        <video src="../images/Presentationtcpip.mp4" controls="0"></video>
+        <h1>
+            <li id="ju">
+                Pourquoi le mot «internet» ?
+            </li>
+        </h1>
+        <p>«Network» est le mot anglais pour «réseau». En interconnectant tous les réseaux de la planète entre eux (militaires, universités, gouvernements, entreprises, fournisseurs d'accès...), on obtient un réseau géant qui couvre une grande partie de la planète. «Internet» = «Inter-networks» Internet est donc l'interconnexion de tous les réseaux de la planète.</p>
+
+        <h1>
+            <li id="mo">
+                Un réseau informatique mondial
+            </li>
+        </h1>
+        <p>Internet est donc l'interconnexion de nombreux networks (réseaux). Il est composé de milliers d'ordinateurs en permanence allumés, reliés entre-eux par différents types de liaison (lignes spécialisées, fibres optiques etc...) et accessibles à tout moment. Ces ordinateurs proposent des contenus, pour la plupart gratuits, en accès libre. C'est pourquoi ils sont appelés "serveurs"</p>
+        <p>Cette plate-forme d'échange universelle offre la possibilité, quelles que soient les machines (PC, Mac, consoles ou autres), d’échanger entre elles tous types d’informations et de documents (texte, image, son, vidéo). Le croisement matériel de câbles sur presque toute la surface de la planète a donné, par analogie, le terme de Web (toile d'araignée) pour désigner ce réseau des réseaux. Il s'agit également d'un espace de dialogue. La messagerie électronique, les forums de discussion (newsgroups), le "chat" sont devenus les concurrents du courrier traditionnel. Internet offre donc différents services qui utilisent des règles de transport de données propres à chacun. Ces règles correspondent à des protocoles:</p>
+        <center><p>Les principaux protocoles</p></center>
+        <table border="1">
+            <tr >
+                <td>Nom</td>
+                <td>Fonction</td>
+            </tr>
+            <tr>
+                <td> 	
+                    FTP
+                </td>
+                <td>
+                    FTP (File Transfer Protocol) s’occupe des transferts de fichiers.
+                </td>
+            </tr>
+            <tr>
+                <td>TCP</td>
+                <td>TCP (Transmission Control Protocole) s’assure que les connexions entre deux ordinateurs sont établies et maintenues.</td>
+            </tr>
+            <tr>
+                <td>IP</td>
+                <td>IP (Internet Protocol) gère les adresses logiques des nœuds (stations,…).
+                </td>
+            </tr>
+            <tr>
+                <td>PPP</td>
+                <td>PPP (Point to Point Protocol) permet d’établir une connexion distante par téléphone. PPP (après SLIP) est utilisé par les fournisseurs d’accès à Internet.
+                </td>
+            </tr>
+            <tr>
+                <td>ARP </td>
+                <td>ARP (Adress Resolution Control) fait correspondre les adresses logiques (IP) avec les adresses physiques (MAC).
+                </td>
+            </tr>
+            <tr>
+                <td>SMTP</td>
+                <td>SMTP (Simple Mail Transport Protocol) permet d’envoyer des courriers électroniques.</td>
+            </tr>
+            <tr>
+                <td>POP3 & IMAP4 </td>
+                <td>POP 3 (Post Office Protocol version 3) et IMAP 4 (Internet Message Advertising Protocol version 4) permettent de se connecter à un serveur de messagerie et de récupérer son courrier électronique.
+                </td>
+            </tr>
+
+
+        </table>
+        
+        
+        
+        <h1>
+            <li id="lo">
+                Tout le monde à égalité
+            </li>  
+        </h1>
+        <p>Le principe d'internet, c'est que une fois que vous y êtes connecté(e), vous êtes à égalité avec les autres: Chaque ordinateur connecté possède une adresse unique (appelée adresse IP) et peut envoyer et recevoir des informations avec n'importe quel autre ordinateur. Le réseau internet ne fait aucune distinction. Les distances n'ont aucune importance: Vous ne payez pas plus cher que vous envoyiez quelque chose à votre voisin de palier qu'à quelqu'un à Taïwan. (C'est juste que l'information mettra un tout petit peu plus de temps pour arriver à Taïwan.)</p>
+        <p>Internet n'est là que pour transporter vos données jusqu'à l'ordinateur de votre choix. Il ne fournit aucun autre service. Vous êtes libre d'en faire ce que vous voulez. Bien sûr des tas d'applications ont été mises en place pour rendre internet plus pratique.</p>
+        <p> La seule inégalité, c'est le débit dont vous disposez.</p>
+    </ol>
+    <h4>copyright © 2021-2022</h4>
+</body>
+</html>

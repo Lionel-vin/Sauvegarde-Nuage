@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La suite de protocole TCP/IP</title>
+</head>
+<body>
+    <h1>La suite de protocoles TCP / IP</h1>
+    <p>Les protocoles TCP/IP se situent dans un modèle souvent nommé "famille de protocoles TCP/IP".</p>
+    <p>Les protocoles TCP et IP ne sont que deux des membres de la suite de protocoles IP.</p>
+    <strong><i><p>IP (Internet Protocol, Protocole Internet)</p></i></strong>
+    <p>IP est un protocole qui se charge de l'acheminement des paquets pour tous les autres protocoles de la famille TCP/IP. Il fournit un système de remise de données optimisé sans connexion. Le terme « optimisé » souligne le fait qu'il ne garantit pas que les paquets transportés parviennent à leur destination, ni qu'ils soient reçus dans leur ordre d'envoi. La fonctionnalité de somme de contrôle du protocole ne confirme que l'intégrité de l'en-tête IP. Ainsi, seuls les protocoles de niveau supérieur sont responsables des données contenues dans les paquets IP (et de leur ordre de réception).</p>
+    <p>Le protocole IP travaille en <strong>mode non connecté</strong>, c'est-à-dire que les paquets émis par le niveau 3 sont <strong>acheminés de manière autonome</strong> (datagrammes), sans garantie de livraison.</p>
+    <p>Le <strong>datagramme</strong> correspond au format de paquet défini par le protocole Internet. Les cinq ou six (sixième facultatif) premier mots de 32 bits représentent les informations de contrôle appelées en-tête.</p>
+    <h3>Figure 1.2. datagramme IP</h3>
+
+    <table border="4px">
+        <tr>
+            
+                <td>version (4 bits)</td>
+                <td>Longueur <br>d'en-têtes <br>(4bits)</td>
+                <td>Types de services <br>(8bits)</td>
+                <td>Longueur totale(16bits)</td>
+            
+        </tr>
+        <tr>
+            <td>
+                identifications <br>(16 bits)
+            </td>
+            <td>Drapeau <br> (3bits)</td>
+            <td>décalage fragment(13 bits)</td>
+        </tr>
+        <tr>
+            <td>Durée de vie <br>(8 bits)</td>
+            <td>Protocole <br>(8 bits)</td>
+            <td>Somme de contrôle en tête <br>(16 bits)</td>
+        </tr>
+        <tr>Adresse IP source (32 bits)</tr>
+        <tr>Adresse IP destination (32bits)</tr>
+        <tr>Données</tr>
+    </table>
+    <p>La longueur théorique maximale d'un datagramme IP est de 65535 octets. En pratique la taille maximale du datagramme est limitée par la longueur maximale des trames transportées sur le réseau physique. La fragmentation du datagramme (définie dans le 2ème mot de 32 bits) devient alors nécessaire dès que sa taille ne lui permet plus d'être directement transporté dans une seule trame physique. Les modules internet des équipements prennent en charge le découpage et le réassemblage des datagrammes.</p>
+    <p>Le protocole Internet transmet le datagramme en utilisant l'adresse de destination contenue dans le cinquième mot de l'en-tête. L'adresse de destination est une adresse IP standard de 32 bits permettant d'identifier le réseau de destination et la machine hôte connectée à ce réseau.</p>
+    <p><strong>Dans un réseau TCP/IP, on assigne généralement une adresse IP à chaque hôte.</strong> Le terme d'hôte est pris dans son sens large, c'est à dire un "noeud de réseau". Une imprimante, un routeur, un serveur, un poste de travail sont des noeuds qui peuvent avoir également un nom d'hôte, s'ils ont une adresse IP.</p>
+<h1>TCP (Transmission Control Protocol,Protocole de contrôle de la transmission)</h1>
+    <p>TCP est probablement le protocole IP de niveau supérieur le plus répandu. TCP fournit un service sécurisé de remise des paquets. TCP fournit un protocole fiable, orienté connexion, au-dessus d'IP (ou encapsulé à l'intérieur d'IP). TCP garantit l'ordre et la remise des paquets, il vérifie l'intégrité de l'en-tête des paquets et des données qu'ils contiennent. TCP est responsable de la retransmission des paquets altérés ou perdus par le réseau lors de leur transmission. Cette fiabilité fait de TCP/IP un protocole bien adapté pour la transmission de données basée sur la session, les applications client-serveur et les services critiques tels que le courrier électronique.</p>
+    <p>La fiabilité de TCP a son prix. Les en-têtes TCP requièrent l'utilisation de bits supplémentaires pour effectuer correctement la mise en séquence des informations, ainsi qu'un total de contrôle obligatoire pour assurer la fiabilité non seulement de l'en-tête TCP, mais aussi des données contenues dans le paquet. Pour garantir la réussite de la livraison des données, ce protocole exige également que le destinataire accuse réception des données.</p>
+    <p>Ces accusés de réception (ACK) génèrent une activité réseau supplémentaire qui diminue le débit de la transmission des données au profit de la fiabilité. Pour limiter l'impact de cette contrainte sur la performance, la plupart des hôtes n'envoient un accusé de réception que pour un segment sur deux ou lorsque le délai imparti pour un ACK expire.</p>
+    <p>Sur une connexion TCP entre deux machines du réseau, les messages (ou paquets TCP) sont acquittés et délivrés en séquence.</p>
+<h1>UDP (User Datagram Protocol)</h1>
+    <p>UDP est un complément du protocole TCP qui offre un service de datagrammes sans connexion qui ne garantit ni la remise ni l'ordre des paquets délivrés. Les sommes de contrôle des données sont facultatives dans le protocole UDP. Ceci permet d'échanger des données sur des réseaux à fiabilité élevée sans utiliser inutilement des ressources réseau ou du temps de traitement. Les messages (ou paquets UDP) sont transmis de manière autonome (sans garantie de livraison.).</p>
+<h1>ARP (Address Resolution Protocol)</h1>
+    <p>Le protocole ARP permet de déterminer l'adresse physique (ou MAC) d'un noeud à partir de son adresse IP en effectuant une diffusion du type "qui est X2.X2.X2.X2 ? " </p>
+    <h3>Figure 1.3. Protocoles TCP/IP et OSI</h3>
+    <img src="../images/figure1,3 (1).PNG" alt="">
+<h2>Fonctionnement général</h2>
+    <p>Pour désigner les informations transmises et leur enveloppe, selon le niveau concerné, on parle de message(ou de flux) entre applications, de datagramme (ou segment) au niveau TCP, de paquet au niveau IP, et enfin, de trames au niveau de l'interface réseau (Ethernet ou Token Ring).</p>
+    <p>Les protocoles du niveau application les plus connus sont :</p>
+    <ul>
+        <li><strong>HTTP</strong> (Hyper Text Transfer Protocol) permet l'accès aux documents HTML et le transfert de fichiers depuis un site WWW</li>
+        <li><strong>FTP</strong> (File Transfer Protocol) pour le transfert de fichiers s'appuie sur TCP et établit une connexion sur un serveur FTP</li>
+        <li><strong>Telnet</strong> pour la connexion à distance en émulation terminal, à un hôte Unix/Linux.</li>
+        <li><strong>SMTP</strong> (Simple Mail Transfer Protocol) pour la messagerie électronique (UDP et TCP)</li>
+        <li><strong>SNMP</strong> (Simple Network Management Protocol) pour l'administration du réseau</li>
+        <li><strong>NFS</strong> (Network File System) pour le partage des fichiers Unix/Linux.</li>
+        
+    </ul>
+<a href="sceance3.html"><img src="../images/retour.gif" alt=""></a>
+</body>
+</html>

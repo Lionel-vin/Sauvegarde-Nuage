@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+@font-face {
+    font-family: police;
+    src: url("font/Lalezar-Regular.ttf");
+}
+
+.un{
+    position: fixed;
+    box-shadow: #3b2451;
+    position: fixed;
+    border-radius: 7px;
+    border: 2px solid #3b2451;
+    width: 400px;
+    height: 500px;
+    background-color: #FFD5BF;
+    text-align: center;
+    padding-left: 6px;
+    padding-top: 70px;
+    left: 35%;
+    top: 50px;
+    z-index: 10000;
+}
+.fo{
+    width: 100vw;
+    height: 100vh;
+    background:rgba(242, 185, 244, 0.7);
+}
+.quitter{
+    text-decoration: none;
+    font-size: 50px;
+    color: black;
+    position: absolute;
+    top: -8px;
+    right: 4px;
+}
+.icon{
+    width: 25px;
+    height: 25px;
+}
+.supprimer{
+    padding-inline-end: 150px;
+    padding-block: 1px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: none;
+    position: absolute;
+    top: 6px;
+    left: 4px;
+    background-color: #FF8D8D;
+}
+.p{
+    font-family: police;
+    font-size: 15px;
+    position: absolute;
+    top: 6px;
+    left: 50px;
+}
+.image{
+    border-radius: 7px;
+    margin-top: -28px;
+    margin-left: 12%;
+    width: 300px;
+    height: 350px;
+    background-color: rgb(229, 81, 73);
+    background-size: cover;
+}
+.titre{
+    font-family: police;
+    font-size: 18px;
+}

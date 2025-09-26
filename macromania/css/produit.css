@@ -1,0 +1,61 @@
+@font-face {
+    font-family: police;
+    src: url("../font/Lalezar-Regular.ttf");
+}
+
+.background{
+    width: 206px;
+    height: 380px;
+    border-radius: 14px;
+    position: absolute;
+    background-color: #3b2451;
+    transition: 0.5s;
+}
+
+.supprim{
+    width:56px;
+    height: 12px;
+    
+}
+.photo{
+    
+    background-size: cover;
+    border-radius: 3px;
+    width: 166px;
+    height:190px;
+    margin-top: 12px;
+    margin-left: 20px;
+    background-color: aquamarine;
+}
+.d{
+    font-family: police;
+    color: aliceblue;
+    text-align: center;
+    font-size: 14px;
+}
+.titr{
+    font-family: police;
+    color: aliceblue;
+    text-align: center;
+    font-size: 14px;
+}
+.rupt{
+    padding-left: 2px;
+    margin-top: -6px;
+    margin-left: 3PX;
+    width:60px;
+    height: 15px;
+    background-color: #ed4e4e;  
+    border-radius: 3px;
+}
+.r{
+
+    font-size: 10px;
+    font-family: police;
+}
+.imageinfo{
+    visibility: hidden;
+}
+.idpro{
+    visibility: hidden;
+}

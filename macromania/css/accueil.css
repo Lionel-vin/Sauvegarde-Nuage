@@ -1,0 +1,161 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+@font-face {
+    font-family: police;
+    src: url("../font/Lalezar-Regular.ttf");
+}
+.head{
+    width: 100vw;
+    height: 90px;
+    background-color: #8A57D8;
+    position: fixed;
+    z-index: 10;
+   
+}
+
+body{
+    background-color: #FFD5BF;
+}
+h1{
+    text-align: center;
+    font-family: police;
+    color: #FFF4D4;
+    font-size: 32px;
+    font-weight: lighter;
+}
+
+.enbas{
+    display: flex;
+}
+.menu{
+    width: 160px;
+    height: 100vh;
+    background-color: #8A57D8;
+    position: fixed;
+    top: 90px;
+    z-index: 10;
+}
+.lien{
+    transition: 0.3s;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #FFF4D4;
+    font-family: police;
+    margin: 12PX;
+    padding: 12px;
+}
+.lien:hover{
+    background-color: #3b2451;
+    transition: 0.3s;
+}
+ul{
+    justify-content: space-around;
+}
+li{
+    padding: 12px;
+}
+.produit{
+    margin-top: 120px;
+    margin-left: 180px;
+    
+    width: 100%;  
+}
+.ajouter{
+    border-radius: 7px;
+    padding: 20px;
+    background-color: #3b2451;
+    font-family: police;
+    color: aliceblue;
+    position: fixed;
+    text-decoration: none;
+    bottom: 20px;
+    right: 20px;
+    z-index: 999;
+    transition: 0.3s;
+}
+.ajouter:hover{
+    background-color: #765893;
+    transition: 0.3s;
+
+}
+
+#formulaire{
+    box-shadow: #3b2451;
+    position: fixed;
+    
+    border-radius: 7px;
+    border: 2px solid #3b2451;
+    width: 400px;
+    height: 500px;
+    background-color: #FFD5BF;
+    text-align: center;
+    padding-left: 6px;
+    padding-top: 70px;
+    left: 35%;
+    top: 50px;
+    z-index: 10000;
+
+}
+#formulaire:target{
+    visibility: visible;
+}
+.sub{
+    transition: 0.3s;
+    background:rgba(158, 54, 232, 0.3);
+    padding: 12px;
+    padding-inline: 70px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+.sub:hover{
+    transform: scale(1.08);
+    /*padding-inline: 80px;*/
+    transition: 0.3s;
+}
+input{
+    border: 0.7px solid black;
+    background: rgba(158, 54, 232, 0.1);
+}
+.close{
+    padding: 4px;
+    text-decoration: none;
+    color: black;
+    font-size: 50px;
+    position: absolute;
+    right: 15px;
+    top: -10px;
+    transform: rotate(90deg);
+    transition: 0.3s;
+}
+.close:hover{
+    border-radius: 30px;
+    background: rgba(149, 84, 196, 0.6);
+    transition: 0.3s;
+}
+select{
+    background: rgba(158, 54, 232, 0.1);
+}
+#fond{
+    visibility: hidden;
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    background:rgba(242, 185, 244, 0.7);
+    z-index: 999999999;
+}
+#fond:target{
+    visibility: visible;
+}
+.background:hover{
+        transform: scale(1.07);
+        transition: 0.3s;
+        cursor: pointer;
+}
+.unprod{
+    width: 100vw;
+    height: 100vh;
+    z-index: 9999999999;
+    position: fixed;
+}
